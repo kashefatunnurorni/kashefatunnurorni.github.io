@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kashefatun Nur Orni — Research Portfolio</title>
+<meta name="description" content="Research portfolio of Kashefatun Nur Orni, Biochemistry & Biotechnology student at USTC, Bangladesh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f6f1;--card:#fff;--ink:#14231f;--mut:#5b6b66;--line:#e3e0d7;--acc:#0f766e;--acc2:#b45309;--soft:#e6f2ef}
+@media(prefers-color-scheme:dark){:root:not([data-t=l]){--bg:#0d1715;--card:#14231f;--ink:#eef3f1;--mut:#9db0aa;--line:#233630;--acc:#2dd4bf;--acc2:#fbbf24;--soft:#10302b}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2;margin:0}
+a{color:var(--acc)}
+.w{max-width:1040px;margin:auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:20px;height:58px;overflow-x:auto;white-space:nowrap}
+nav b{font-family:Fraunces,serif;margin-right:auto;font-size:18px}
+nav a{color:var(--mut);text-decoration:none;font-size:14px;font-weight:500}nav a:hover{color:var(--acc)}
+.hero{padding:70px 0 50px;background:radial-gradient(900px 400px at 85% -10%,var(--soft),transparent)}
+.hero .w{display:grid;grid-template-columns:1fr 260px;gap:40px;align-items:center}
+.tag{display:inline-block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);font-weight:600;margin-bottom:14px}
+.hero h1{font-size:clamp(36px,6vw,60px)}
+.hero h2{font-size:clamp(18px,2.4vw,24px);font-weight:500;color:var(--mut);margin:12px 0 18px}
+.hero p{max-width:560px;color:var(--mut)}
+.ph{width:260px;height:260px;border-radius:50%;overflow:hidden;border:6px solid var(--card);box-shadow:0 20px 50px rgba(15,118,110,.25);display:grid;place-items:center;background:linear-gradient(135deg,var(--acc),#134e4a);color:#fff;font:700 64px Fraunces,serif;justify-self:center}
+.ph img{width:100%;height:100%;object-fit:cover}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.b{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font:500 14px Inter;cursor:pointer}
+.b.p{background:var(--acc);border-color:var(--acc);color:#fff}.b:hover{filter:brightness(1.06)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:34px}
+.st{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.st b{font:700 30px Fraunces,serif;color:var(--acc);display:block}.st span{font-size:13px;color:var(--mut)}
+section{padding:54px 0 6px}
+section h2{font-size:30px;margin-bottom:24px;display:flex;align-items:center;gap:14px}
+section h2:after{content:"";flex:1;height:1px;background:var(--line)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:14px;transition:.2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.card h3{font-size:18px}.m{color:var(--mut);font-size:14px}.per{float:right;font-size:13px;color:var(--acc2);font-weight:600;margin-left:12px}
+.tl{border-left:2px solid var(--line);padding-left:22px;margin-left:6px}.tl .card{position:relative}
+.tl .card:before{content:"";position:absolute;left:-30px;top:24px;width:12px;height:12px;border-radius:50%;background:var(--acc);border:3px solid var(--bg)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chip{background:var(--soft);color:var(--acc);padding:7px 14px;border-radius:99px;font-size:14px;font-weight:500}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}.grid2 .card{margin:0}
+.doi{display:inline-block;margin-top:8px;font-size:13px;font-weight:600}
+footer{margin-top:60px;padding:30px 0;border-top:1px solid var(--line);color:var(--mut);font-size:14px;text-align:center}
+.rv{opacity:0;transform:translateY(16px);transition:.6s}.rv.in{opacity:1;transform:none}
+@media(max-width:760px){.hero .w{grid-template-columns:1fr}.ph{order:-1;width:190px;height:190px;font-size:48px}}
+@media print{nav,#adm,.b,footer a{display:none}.rv{opacity:1;transform:none}}
+/* admin */
+#lg{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;place-items:center;z-index:50}
+#lg div{background:var(--card);padding:26px;border-radius:16px;width:320px}
+#lg input,#adm input,#adm textarea{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:14px Inter;margin:4px 0 8px}
+#adm{position:fixed;top:0;right:0;bottom:0;width:min(480px,100%);background:var(--card);border-left:1px solid var(--line);z-index:40;display:none;flex-direction:column;box-shadow:-20px 0 50px rgba(0,0,0,.2)}
+#adm header{padding:14px 18px;border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#adm header b{font:700 18px Fraunces,serif;margin-right:auto}
+#adm .bd{overflow:auto;padding:14px 18px;flex:1}
+#adm details{border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:0 12px}
+#adm summary{padding:12px 0;font-weight:600;cursor:pointer}
+#adm label{font-size:12px;color:var(--mut);font-weight:600}
+#adm .it{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:8px;background:var(--bg)}
+#adm .it.ov{outline:2px dashed var(--acc)}
+#adm .hd{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--mut)}
+.hg{cursor:grab;user-select:none;font-size:18px;padding:0 6px}
+.x{background:none;border:0;color:#dc2626;cursor:pointer;font-size:13px}
+.sm{padding:6px 11px;font-size:13px}
+#msg{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-size:14px;z-index:99;display:none}
+</style>
+</head>
+<body>
+<nav><div class="w"><b id="nb"></b><a href="#about">About</a><a href="#education">Education</a><a href="#publications">Publications</a><a href="#interests">Research</a><a href="#experience">Experience</a><a href="#training">Training</a><a href="#contact">Contact</a></div></nav>
+<main id="site"></main>
+<div id="lg"><div><h3>Admin login</h3><p class="m">Enter your password to edit the portfolio.</p><input id="pw" type="password" placeholder="Password" autocomplete="current-password"><p id="le" class="m" style="color:#dc2626;margin:0 0 8px"></p><button class="b p" id="go">Unlock</button> <button class="b" id="cl">Cancel</button></div></div>
+<aside id="adm"></aside>
+<div id="msg"></div>
+<script>
+const HASH="2b7cd12b66ecb64ceaa708b2500efe0efc9b37d6cc2e69523a3093698b0cffc8",KEY="orni_portfolio_draft";
+const DEF={hidden:[],
+profile:{name:"Kashefatun Nur Orni",title:"Undergraduate Researcher in Biochemistry & Biotechnology",tagline:"Drug design · Genomics & bioinformatics · Sustainable science",affiliation:"University of Science and Technology Chittagong (USTC), Bangladesh",location:"Chittagong, Bangladesh",email:"kashefatunnurr@gmail.com",linkedin:"https://www.linkedin.com/in/kashefatunnurorni/",photo:"",
+about:"I am an undergraduate student in Biochemistry and Biotechnology at USTC and a research enthusiast and scientific writer. With training in computer-aided drug design, genomics, bioinformatics and research writing, and membership in global scientific communities including the American Chemical Society and the American Society for Microbiology, I am passionate about advancing biotechnology, drug design and sustainable scientific innovation."},
+interests:["Computer-Aided Drug Design","Genomics & Bioinformatics","Precision Oncology & NGS","Microbiology & Immunology","Genetic Engineering","Sustainable Science & Green Chemistry"].map(t=>({t})),
+education:[
+{degree:"B.Sc. in Biochemistry and Biotechnology",org:"University of Science and Technology Chittagong (USTC)",period:"2024 – Present",detail:"Coursework: Biochemistry, Molecular & Cell Biology, Microbiology, Immunology, Genetic Engineering, Biotechnology, Lab Techniques, Research Project. CGPA 3.38/4.00 (2nd semester)."},
+{degree:"Higher School Certificate (HSC), Science",org:"Agrabad Mohila College, Chittagong",period:"2019 – 2021",detail:"GPA 5.00 / 5.00. Physics, Chemistry, Biology, Higher Mathematics, Statistics, ICT."},
+{degree:"Secondary School Certificate (SSC), Science",org:"Chittagong Government Girl's High School",period:"2017 – 2019",detail:"GPA 4.28 / 5.00."}],
+publications:[{title:"Nickel Catalyst Turns Single-Use Plastics into Canvases at Low Heat – No Sorting Demanded",authors:"Kashefatun Nur Orni",venue:"Medium (science article)",year:"2025",doi:""}],
+experience:[
+{role:"Science Blog Writer",org:"Medium",period:"2025 – Present",detail:"Writing researched, accessible articles on science, technology and research to educate readers and build a following."},
+{role:"Private Tutor (Class 6–8)",org:"Self-employed, Chittagong",period:"2024 – Present",detail:"Personalized lesson plans and study material; progress tracking and regular communication with parents."}],
+training:[
+{title:"Next-Generation Sequencing: Pioneering Precision Oncology",org:"BBTech Science Club, USTC",date:"Nov 2025"},
+{title:"2nd Bioinformatics to Publication Workshop",org:"Innovative Research Center (IRC)",date:"Sep 2025"},
+{title:"Importance of Bioinformatics and Data Analysis in Scientific Research",org:"Plasma Cell Research Center (PCRC)",date:"Sep 2025"},
+{title:"Mastering Research Writing: From Structure to Successful Publication",org:"BBTech Science Club, USTC",date:"Oct 2025"},
+{title:"A Journey into the Realm of Undergraduate Research",org:"BBTech Journal Club & Science Club, USTC",date:"Oct 2025"},
+{title:"Fully Funded International Bootcamp on Genomics and Bioinformatics",org:"Genomac Institute Inc.",date:"May 2025"},
+{title:"Basic Research Training with Emphasis on Computer-Aided Drug Design and Publication",org:"CADD Lab, GSTU",date:""},
+{title:"Explorations in Innovative Medicine through the Erasmus Mundus Joint Masters Scholarship",org:"USTC BBTech Debate Club",date:""}],
+memberships:[
+{title:"Student Member",org:"American Chemical Society (ACS)",period:"2025 – Present",detail:""},
+{title:"Student Member",org:"American Society for Microbiology (ASM)",period:"2024 – Present",detail:"Participating in collaborative microbiology and biotechnology research initiatives and outreach."}],
+skills:["Scientific writing","Bioinformatics","Data analysis","Canva Pro","Microsoft Excel","Microsoft PowerPoint","Google Tools"].map(t=>({t})),
+languages:[{lang:"Bengali",level:"Native"},{lang:"English",level:"B2 – Independent user"}]};
+const L={
+education:{l:"Education",f:[["degree","Degree"],["org","Institution"],["period","Period"],["detail","Details","ta"]]},
+publications:{l:"Publications & Writing",doi:1,f:[["title","Title","ta"],["authors","Authors"],["venue","Journal / Platform"],["year","Year"],["doi","DOI or link"]]},
+interests:{l:"Research interests",f:[["t","Interest"]]},
+experience:{l:"Experience",f:[["role","Role"],["org","Organization"],["period","Period"],["detail","Details","ta"]]},
+training:{l:"Training & Certifications",f:[["title","Title","ta"],["org","Organizer"],["date","Date"]]},
+memberships:{l:"Memberships",f:[["title","Role"],["org","Organization"],["period","Period"],["detail","Details","ta"]]},
+skills:{l:"Skills",f:[["t","Skill"]]},
+languages:{l:"Languages",f:[["lang","Language"],["level","Level"]]}};
+const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let D=JSON.parse(JSON.stringify(DEF)),admin=false;
+const toast=m=>{const e=$("#msg");e.textContent=m;e.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",2800)};
+const doiUrl=d=>!d?"":/^https?:/.test(d)?d:"https://doi.org/"+d.replace(/^doi:/i,"");
+const show=id=>!D.hidden.includes(id);
+function render(){
+const p=D.profile,ini=p.name.split(/\s+/).map(w=>w[0]).slice(0,2).join("");
+$("#nb").textContent=p.name;
+const per=(a,b)=>b?`<span class="per">${esc(b)}</span>`:"";
+const tl=(k,fn)=>show(k)?`<section id="${k}" class="rv"><div class="w"><h2>${L[k].l}</h2><div class="${k=="education"||k=="experience"?"tl":""}">${D[k].map(fn).join("")}</div></div></section>`:"";
+$("#site").innerHTML=`
+<header class="hero"><div class="w"><div><span class="tag">Research Portfolio</span><h1>${esc(p.name)}</h1><h2>${esc(p.title)}</h2><p>${esc(p.tagline)}<br>${esc(p.affiliation)}</p>
+<div class="btns"><a class="b p" href="#contact">Get in touch</a><a class="b" href="#publications">Publications</a>${p.linkedin?`<a class="b" target="_blank" rel="noopener" href="${esc(p.linkedin)}">LinkedIn ↗</a>`:""}<button class="b" onclick="print()">Download PDF</button></div></div>
+<div class="ph">${p.photo?`<img src="${p.photo}" alt="${esc(p.name)}">`:esc(ini)}</div></div>
+<div class="w"><div class="stats"><div class="st"><b>${D.training.length}</b><span>Trainings & workshops</span></div><div class="st"><b>${D.publications.length}</b><span>Publications & articles</span></div><div class="st"><b>${D.memberships.length}</b><span>International memberships</span></div><div class="st"><b>5.00</b><span>HSC GPA (out of 5)</span></div></div></div></header>
+${show("about")?`<section id="about" class="rv"><div class="w"><h2>About</h2><p style="max-width:780px">${esc(p.about)}</p></div></section>`:""}
+${tl("education",e=>`<div class="card"><h3>${esc(e.degree)}${per(0,e.period)}</h3><div class="m">${esc(e.org)}</div><p style="margin:8px 0 0">${esc(e.detail)}</p></div>`)}
+${show("publications")?`<section id="publications" class="rv"><div class="w"><h2>Publications & Writing</h2>${D.publications.map(x=>`<div class="card"><h3>${esc(x.title)}</h3><div class="m">${esc(x.authors)}</div><div class="m"><i>${esc(x.venue)}</i>${x.year?" · "+esc(x.year):""}</div>${x.doi?`<a class="doi" target="_blank" rel="noopener" href="${esc(doiUrl(x.doi))}">View source ↗</a>`:""}</div>`).join("")}</div></section>`:""}
+${show("interests")?`<section id="interests" class="rv"><div class="w"><h2>Research Interests</h2><div class="chips">${D.interests.map(x=>`<span class="chip">${esc(x.t)}</span>`).join("")}</div></div></section>`:""}
+${tl("experience",e=>`<div class="card"><h3>${esc(e.role)}${per(0,e.period)}</h3><div class="m">${esc(e.org)}</div><p style="margin:8px 0 0">${esc(e.detail)}</p></div>`)}
+${show("training")?`<section id="training" class="rv"><div class="w"><h2>Training & Certifications</h2><div class="grid2">${D.training.map(x=>`<div class="card"><h3 style="font-size:16px">${esc(x.title)}</h3><div class="m">${esc(x.org)}${x.date?" · "+esc(x.date):""}</div></div>`).join("")}</div></div></section>`:""}
+${show("memberships")?`<section id="memberships" class="rv"><div class="w"><h2>Memberships</h2><div class="grid2">${D.memberships.map(x=>`<div class="card"><h3 style="font-size:17px">${esc(x.org)}${per(0,x.period)}</h3><div class="m">${esc(x.title)}</div><p class="m" style="margin:6px 0 0">${esc(x.detail)}</p></div>`).join("")}</div></div></section>`:""}
+${show("skills")?`<section id="skills" class="rv"><div class="w"><h2>Skills & Languages</h2><div class="chips">${D.skills.map(x=>`<span class="chip">${esc(x.t)}</span>`).join("")}${D.languages.map(x=>`<span class="chip" style="background:transparent;border:1px solid var(--line);color:var(--ink)">${esc(x.lang)} · ${esc(x.level)}</span>`).join("")}</div></div></section>`:""}
+<section id="contact" class="rv"><div class="w"><h2>Contact</h2><div class="card"><p style="margin:0 0 6px"><b>${esc(p.name)}</b><br><span class="m">${esc(p.affiliation)} · ${esc(p.location)}</span></p><div class="btns" style="margin-top:12px"><a class="b p" href="mailto:${esc(p.email)}">${esc(p.email)}</a>${p.linkedin?`<a class="b" target="_blank" rel="noopener" href="${esc(p.linkedin)}">LinkedIn ↗</a>`:""}</div></div></div></section>
+<footer><div class="w">© ${new Date().getFullYear()} ${esc(p.name)} · <a href="#admin" id="al">Admin</a></div></footer>`;
+$("#al").onclick=e=>{e.preventDefault();admin?openAdm():login()};
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add("in")),{threshold:.05});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+}
+const draft=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){toast("Draft too large to store — export JSON")}};
+async function sha(s){return[...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,"0")).join("")}
+function login(){$("#lg").style.display="grid";$("#pw").value="";$("#le").textContent="";$("#pw").focus()}
+$("#cl").onclick=()=>$("#lg").style.display="none";
+$("#go").onclick=async()=>{if(await sha($("#pw").value)===HASH){admin=true;sessionStorage.setItem("adm","1");$("#lg").style.display="none";openAdm()}else $("#le").textContent="Incorrect password."};
+$("#pw").onkeydown=e=>e.key=="Enter"&&$("#go").click();
+if(location.hash=="#admin")setTimeout(login,300);
+function openAdm(){$("#adm").style.display="flex";renderAdm()}
+function renderAdm(){
+const p=D.profile,pf=[["name","Full name"],["title","Title"],["tagline","Tagline"],["affiliation","Affiliation"],["location","Location"],["email","Email"],["linkedin","LinkedIn URL"],["about","About","ta"]];
+const fld=(attr,k,l,v,t)=>`<label>${l}</label>${t?`<textarea rows="4" ${attr} data-k="${k}">${esc(v)}</textarea>`:`<input ${attr} data-k="${k}" value="${esc(v)}">`}`;
+$("#adm").innerHTML=`<header><b>Dashboard</b><button class="b sm" id="ex">Export</button><label class="b sm" style="margin:0;color:var(--ink)">Import<input type="file" id="im" accept=".json" hidden></label><button class="b p sm" id="pub">Publish</button><button class="b sm" id="lo">Close</button></header>
+<div class="bd"><p class="m" style="margin-top:0">Edits appear on the site instantly and are saved as a draft in this browser. Click <b>Publish</b> to make them live for everyone. Drag the ⠿ handle to reorder.</p>
+<details open><summary>Profile & photo</summary><label>Photo</label><div style="display:flex;gap:10px;align-items:center;margin-bottom:8px"><div class="ph" style="width:64px;height:64px;font-size:20px;border-width:2px;box-shadow:none;margin:0">${p.photo?`<img src="${p.photo}">`:"?"}</div><input type="file" id="phf" accept="image/*" style="margin:0"><button class="x" id="phx">Remove</button></div>${pf.map(([k,l,t])=>fld('data-s="profile"',k,l,p[k],t)).join("")}</details>
+<details><summary>Show / hide sections</summary>${["about",...Object.keys(L)].filter(k=>k!="languages").map(k=>`<label style="display:flex;gap:8px;margin:6px 0;font-size:14px;color:var(--ink)"><input type="checkbox" style="width:auto;margin:0" data-vis="${k}" ${show(k)?"checked":""}> ${k=="about"?"About":L[k].l}</label>`).join("")}</details>
+${Object.keys(L).map(k=>`<details data-sec="${k}"><summary>${L[k].l} (${D[k].length})</summary>
+${L[k].doi?`<div style="display:flex;gap:6px"><input id="doi" placeholder="Paste DOI e.g. 10.1038/s41586-020-2649-2" style="margin:0"><button class="b p sm" id="doib">Add</button></div><p class="m" style="margin:4px 0 10px">Details are fetched automatically from Crossref.</p>`:""}
+<div class="lst">${D[k].map((it,i)=>`<div class="it" data-i="${i}"><div class="hd"><span class="hg" title="Drag to reorder">⠿</span><button class="x" data-del="${i}">Delete</button></div>${L[k].f.map(([f,l,t])=>fld(`data-s="${k}" data-i="${i}"`,f,l,it[f],t)).join("")}</div>`).join("")}</div>
+<button class="b sm" data-add="${k}" style="margin-bottom:12px">+ Add item</button></details>`).join("")}
+<details><summary>Publish settings (GitHub)</summary><p class="m">Saves <code>data.json</code> directly into your repository. Create a token at GitHub → Settings → Developer settings → Fine-grained tokens, with <b>Contents: read & write</b> for this repo only.</p>
+<label>Repository (owner/name)</label><input id="gr" value="${esc(localStorage.gr||"")}" placeholder="username/username.github.io"><label>Branch</label><input id="gb" value="${esc(localStorage.gb||"main")}"><label>Access token (kept for this session only)</label><input id="gt" type="password" value="${esc(sessionStorage.gt||"")}"></details>
+<details><summary>Danger zone</summary><button class="b sm" id="rs">Reset to original CV content</button></details></div>`;
+const A=$("#adm");
+A.querySelectorAll("[data-s]").forEach(e=>e.oninput=()=>{const s=e.dataset.s;(s=="profile"?D.profile:D[s][e.dataset.i])[e.dataset.k]=e.value;draft();render()});
+A.querySelectorAll("[data-vis]").forEach(e=>e.onchange=()=>{const k=e.dataset.vis;D.hidden=D.hidden.filter(x=>x!=k);if(!e.checked)D.hidden.push(k);draft();render()});
+A.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{const k=b.closest("details").dataset.sec;if(confirm("Delete this item?")){D[k].splice(b.dataset.del,1);draft();render();keep(k)}});
+A.querySelectorAll("[data-add]").forEach(b=>b.onclick=()=>{const k=b.dataset.add,o={};L[k].f.forEach(f=>o[f[0]]="");D[k].push(o);draft();render();keep(k)});
+A.querySelectorAll("details[data-sec]").forEach(d=>{const k=d.dataset.sec;d.querySelectorAll(".it").forEach(el=>{
+el.querySelector(".hg").onpointerdown=()=>el.draggable=true;
+el.ondragstart=e=>{e.dataTransfer.setData("t",el.dataset.i);el.style.opacity=.4};
+el.ondragend=()=>{el.draggable=false;el.style.opacity=1};
+el.ondragover=e=>{e.preventDefault();el.classList.add("ov")};el.ondragleave=()=>el.classList.remove("ov");
+el.ondrop=e=>{e.preventDefault();const a=+e.dataTransfer.getData("t"),b=+el.dataset.i;if(a==b)return;D[k].splice(b,0,D[k].splice(a,1)[0]);draft();render();keep(k)}})});
+$("#phf").onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(480/im.width,480/im.height,1),c=document.createElement("canvas");c.width=im.width*s;c.height=im.height*s;c.getContext("2d").drawImage(im,0,0,c.width,c.height);D.profile.photo=c.toDataURL("image/jpeg",.85);draft();render();keep("profile")};im.src=r.result};r.readAsDataURL(f)};
+$("#phx").onclick=()=>{D.profile.photo="";draft();render();keep("profile")};
+$("#lo").onclick=()=>$("#adm").style.display="none";
+$("#ex").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(D,null,2)],{type:"application/json"}));a.download="data.json";a.click()};
+$("#im").onchange=e=>{const r=new FileReader();r.onload=()=>{try{D={...DEF,...JSON.parse(r.result)};draft();render();renderAdm();toast("Imported")}catch{toast("Invalid file")}};r.readAsText(e.target.files[0])};
+$("#rs").onclick=()=>{if(confirm("Reset everything to the original content?")){D=JSON.parse(JSON.stringify(DEF));localStorage.removeItem(KEY);render();renderAdm()}};
+$("#doib").onclick=addDoi;$("#doi").onkeydown=e=>e.key=="Enter"&&addDoi();
+$("#pub").onclick=publish;
+["gr","gb"].forEach(i=>$("#"+i).oninput=e=>localStorage[i]=e.target.value);$("#gt").oninput=e=>sessionStorage.gt=e.target.value;
+}
+function keep(k){const d=document.querySelector(`#adm details[data-sec="${k}"]`)||document.querySelector("#adm details");d&&(d.open=true)}
+async function addDoi(){
+const raw=$("#doi").value.trim().replace(/^https?:\/\/(dx\.)?doi\.org\//,"").replace(/^doi:/i,"");if(!raw)return;
+if(D.publications.some(p=>p.doi.toLowerCase().endsWith(raw.toLowerCase())))return toast("Already added");
+toast("Fetching from Crossref…");
+try{const r=await fetch("https://api.crossref.org/works/"+encodeURIComponent(raw));if(!r.ok)throw 0;const m=(await r.json()).message;
+const au=(m.author||[]).map(a=>[a.given,a.family].filter(Boolean).join(" ")||a.name).join(", ");
+const y=(m.issued||m["published-print"]||m["published-online"]||{})["date-parts"]?.[0]?.[0]||"";
+D.publications.unshift({title:(m.title||[""])[0].replace(/<[^>]+>/g,""),authors:au,venue:(m["container-title"]||[m.publisher||""])[0],year:String(y),doi:raw});
+draft();render();renderAdm();keep("publications");toast("Publication added")}catch{toast("DOI not found — check it and try again")}}
+const b64=s=>btoa(unescape(encodeURIComponent(s)));
+async function publish(){
+const repo=$("#gr").value.trim(),br=$("#gb").value.trim()||"main",tk=$("#gt").value.trim();
+if(!repo||!tk)return toast("Add repository and token under Publish settings");
+const u=`https://api.github.com/repos/${repo}/contents/data.json`,h={Authorization:"Bearer "+tk,Accept:"application/vnd.github+json"};
+try{toast("Publishing…");let sha;const g=await fetch(u+"?ref="+br,{headers:h});if(g.ok)sha=(await g.json()).sha;
+const r=await fetch(u,{method:"PUT",headers:h,body:JSON.stringify({message:"Update portfolio content",content:b64(JSON.stringify(D,null,2)),branch:br,sha})});
+if(!r.ok)throw 0;toast("Published! Live in about a minute.")}catch{toast("Publish failed — check repo, branch and token")}}
+(async()=>{
+try{const r=await fetch("data.json",{cache:"no-store"});if(r.ok)D={...DEF,...await r.json()}}catch{}
+try{const d=localStorage.getItem(KEY);if(d&&sessionStorage.getItem("adm"))D={...DEF,...JSON.parse(d)}}catch{}
+render();if(sessionStorage.getItem("adm"))admin=true;
+})();
+</script>
+</body>
+</html>
