@@ -1,0 +1,1318 @@
+{
+ "profile": {
+  "name": "Kashefatun Nur Orni",
+  "headerTitle": "Biochemistry & Biotechnology",
+  "title": "Undergraduate Researcher",
+  "position": "Undergraduate student in Biochemistry and Biotechnology",
+  "institution": "University of Science and Technology Chittagong (USTC)",
+  "institutionUrl": "https://ustc.ac.bd/",
+  "institutionLink": "link",
+  "tagline": "Aspiring researcher",
+  "cvUrl": "Kashefatun_Nur_Orni_CV.pdf",
+  "avatarUrl": "images/orni.jpg",
+  "avatarShape": "circle",
+  "yearsExperience": "",
+  "bio": "Biochemistry and Biotechnology undergraduate passionate about neuroscience, cancer research, and computer-aided drug design.",
+  "researchInterests": "Neuroscience, cancer research, and computer-aided drug design (CADD). I am interested in exploring disease mechanisms and identifying potential therapeutic candidates through computational and interdisciplinary research approaches.",
+  "researchPhilosophy": "",
+  "currentResearch": "Wet-lab projects on Lasia spinosa root extracts (nutritional and diuretic activity) and Cordyceps militaris extracts (antioxidant, antimicrobial, and anticancer potential), alongside a computational study of CBP/p300 bromodomain–Y16515 interactions in acute myeloid leukemia.",
+  "socialLinks": [
+   {
+    "id": 1,
+    "name": "Email",
+    "url": "mailto:kashefatunnurr@gmail.com"
+   },
+   {
+    "id": 2,
+    "name": "Website",
+    "url": "https://kashefatunnurorni.github.io/"
+   },
+   {
+    "id": 3,
+    "name": "Google Scholar",
+    "url": "https://scholar.google.com/citations?user=XaKZHcQAAAAJ&hl=en"
+   },
+   {
+    "id": 4,
+    "name": "ORCID",
+    "url": "https://orcid.org/0009-0005-7751-8750"
+   },
+   {
+    "id": 5,
+    "name": "LinkedIn",
+    "url": "https://www.linkedin.com/in/kashefatunnurorni/"
+   },
+   {
+    "id": 6,
+    "name": "ResearchGate",
+    "url": "https://www.researchgate.net/profile/Kashefatun-Orni-2"
+   },
+   {
+    "id": 7,
+    "name": "Medium",
+    "url": "https://medium.com/@kashefatunnurr"
+   }
+  ],
+  "focusTags": [
+   {
+    "id": 1,
+    "text": "Neuroscience",
+    "icon": "fas fa-brain",
+    "color": "blue"
+   },
+   {
+    "id": 2,
+    "text": "Cancer Research",
+    "icon": "fas fa-ribbon",
+    "color": "purple"
+   },
+   {
+    "id": 3,
+    "text": "Computer-Aided Drug Design",
+    "icon": "fas fa-laptop-code",
+    "color": "amber"
+   },
+   {
+    "id": 4,
+    "text": "Molecular Docking",
+    "icon": "fas fa-dna",
+    "color": "teal"
+   },
+   {
+    "id": 5,
+    "text": "Bioinformatics",
+    "icon": "fas fa-diagram-project",
+    "color": "indigo"
+   },
+   {
+    "id": 6,
+    "text": "Scientific Writing",
+    "icon": "fas fa-pen-nib",
+    "color": "cyan"
+   }
+  ],
+  "address": "East Madar Bari, 4000, Chittagong, Bangladesh",
+  "hero": {
+   "showTree": false,
+   "photoPos": {
+    "desktop": "left",
+    "mobile": "top"
+   },
+   "align": {
+    "desktop": "center",
+    "mobile": "center"
+   },
+   "nameSize": 0,
+   "nameColor": "",
+   "posSize": 0,
+   "posColor": "",
+   "bioSize": 0,
+   "bioColor": "",
+   "bgType": "gradient",
+   "bgColor": "#FFFFFF",
+   "bgGradient": "ocean",
+   "bgImage": "",
+   "overlay": 0,
+   "minHeight": 0,
+   "padTop": 0,
+   "padBottom": 0,
+   "showTagline": true,
+   "showInstitution": true,
+   "showAddress": true,
+   "showEmail": true,
+   "showKeywords": true,
+   "showSocial": true,
+   "showCv": true,
+   "slide": true,
+   "photoShape": {
+    "desktop": "",
+    "mobile": ""
+   },
+   "styles": {
+    "photo": {
+     "shadow": {
+      "desktop": "soft",
+      "mobile": "soft"
+     },
+     "width": {
+      "desktop": "240",
+      "mobile": "190"
+     }
+    },
+    "name": {
+     "opacity": {
+      "desktop": "",
+      "mobile": ""
+     },
+     "size": {
+      "desktop": "40",
+      "mobile": "40"
+     },
+     "align": {
+      "desktop": "center",
+      "mobile": "center"
+     }
+    },
+    "position": {
+     "align": {
+      "desktop": "center",
+      "mobile": "center"
+     }
+    },
+    "institution": {
+     "align": {
+      "desktop": "justify",
+      "mobile": "justify"
+     }
+    },
+    "address": {
+     "align": {
+      "desktop": "center",
+      "mobile": "center"
+     }
+    },
+    "socials": {
+     "align": {
+      "desktop": "justify",
+      "mobile": "justify"
+     }
+    },
+    "socialLinks": {
+     "align": {
+      "desktop": "justify",
+      "mobile": "justify"
+     }
+    },
+    "cv": {
+     "align": {
+      "desktop": "justify",
+      "mobile": "justify"
+     }
+    }
+   },
+   "kw": {
+    "showIcon": true,
+    "layout": {
+     "desktop": "center",
+     "mobile": "center"
+    }
+   }
+  },
+  "email": "kashefatunnurr@gmail.com",
+  "contactIntro": "Interested in research collaboration, or have a question about my work? Send me a message.",
+  "contactSubject": "Message from your portfolio website",
+  "contactNameLabel": "",
+  "contactEmailLabel": "",
+  "contactMsgLabel": "",
+  "contactSendLabel": "",
+  "contactSuccessMsg": ""
+ },
+ "aboutMe": {
+  "title": "Hello, This is Orni",
+  "subtitle": "I'm an undergraduate student and aspiring researcher",
+  "description": "Passionate about biomedical research, with particular interests in neuroscience, cancer research, and computer-aided drug design (CADD). Interested in exploring disease mechanisms and identifying potential therapeutic candidates through computational and interdisciplinary research approaches. Developing scientific and technical expertise in molecular biology, bioinformatics, molecular docking, drug discovery, and biomedical research. Enthusiastic about scientific investigation, research collaborations, scientific writing, and academic communication, with a commitment to expanding knowledge and contributing to ongoing research initiatives. Aspiring to pursue advanced research opportunities and contribute to innovative approaches in neuroscience, cancer therapeutics, and drug development.",
+  "left": false
+ },
+ "metrics": [
+  {
+   "id": "manuscripts",
+   "label": "Manuscripts",
+   "source": "publications.total",
+   "value": "",
+   "enabled": true,
+   "prefix": "",
+   "suffix": ""
+  },
+  {
+   "id": "preprints",
+   "label": "Preprints",
+   "source": "manual",
+   "value": "1",
+   "enabled": true,
+   "prefix": "",
+   "suffix": ""
+  },
+  {
+   "id": "conferences",
+   "label": "Conference Presentations",
+   "source": "manual",
+   "value": "2",
+   "enabled": true,
+   "prefix": "",
+   "suffix": ""
+  },
+  {
+   "id": "societies",
+   "label": "Professional Societies",
+   "source": "manual",
+   "value": "2",
+   "enabled": true,
+   "prefix": "",
+   "suffix": ""
+  }
+ ],
+ "news": [
+  {
+   "id": 1,
+   "date": "Sep 2026",
+   "text": "Awarded the Duke of Edinburgh's International Award (Bronze)."
+  },
+  {
+   "id": 2,
+   "date": "Aug 2026",
+   "text": "Joined Aspire Institute Inc. as Campus Leader."
+  },
+  {
+   "id": 3,
+   "date": "Jun 2026",
+   "text": "Received the Aspire Leadership Award 2026."
+  },
+  {
+   "id": 4,
+   "date": "Jan 2026",
+   "text": "Poster presentation at Scholars' Convergence: Research & Innovation Summit 2026, University of Chittagong."
+  },
+  {
+   "id": 5,
+   "date": "Dec 2025",
+   "text": "Co-authored preprint on medRxiv: breast and cervical cancer burden in Bangladesh."
+  }
+ ],
+ "education": [
+  {
+   "id": 1,
+   "degree": "Bachelor of Science in Biochemistry and Biotechnology",
+   "institution": "University of Science and Technology Chittagong (USTC), Chattogram",
+   "institutionUrl": "https://ustc.ac.bd/",
+   "institutionLink": "link",
+   "period": "2024–Present",
+   "cgpa": "Semester-wise: 1st – 2.96 | 2nd – 3.38 (out of 4.00)",
+   "description": "Biochemistry, Molecular & Cell Biology, Microbiology, Immunology, Genetic Engineering, Biotechnology, Lab Techniques, Research Project. EQF level 6."
+  },
+  {
+   "id": 2,
+   "degree": "Higher School Certificate (HSC) in Science",
+   "institution": "Agrabad Mohila College, Chittagong",
+   "institutionUrl": "https://agrabadmohilacollege.edu.bd/",
+   "institutionLink": "link",
+   "period": "2019–2021",
+   "cgpa": "5.00 / 5.00",
+   "description": "Physics, Chemistry, Biology, Higher Mathematics, English, ICT, Statistics, Bangla. EQF level 4."
+  },
+  {
+   "id": 3,
+   "degree": "Secondary School Certificate (SSC) in Science",
+   "institution": "Chittagong Government Girl's High School",
+   "institutionUrl": "https://www.ctggghs.tsmts.com/",
+   "institutionLink": "link",
+   "period": "2017–2019",
+   "cgpa": "4.28 / 5.00",
+   "description": "General Science, Physics, Chemistry, Biology, Mathematics, ICT, English, Bangla. EQF level 2."
+  }
+ ],
+ "skills": {
+  "category1": {
+   "title": "Research & Academic",
+   "subtitle": "Research methods and scientific practice",
+   "bullets": [
+    "[chip] Research Methodology",
+    "[chip] Scientific Writing",
+    "[chip] Literature Review",
+    "[chip] Neurobiology Research",
+    "[chip] Leadership"
+   ],
+   "icon": "",
+   "color": "",
+   "bulletStyle": "chip",
+   "chip": {
+    "showIcon": true,
+    "shape": {
+     "mobile": "pill",
+     "desktop": "pill"
+    }
+   }
+  },
+  "category2": {
+   "title": "Tools & Computational",
+   "subtitle": "Drug discovery and presentation tools",
+   "bullets": [
+    "[chip] Computer-Aided Drug Design",
+    "[chip] Molecular Docking",
+    "[chip] Canva Pro",
+    "[chip] Google Tools",
+    "[chip] Microsoft PowerPoint",
+    "[chip] Microsoft Excel"
+   ],
+   "icon": "",
+   "color": "",
+   "bulletStyle": "chip",
+   "chip": {
+    "showIcon": true,
+    "shape": {
+     "mobile": "pill",
+     "desktop": "pill"
+    }
+   }
+  }
+ },
+ "pubCategories": [
+  {
+   "id": "all",
+   "label": "All Manuscripts"
+  },
+  {
+   "id": "preprint",
+   "label": "Preprint"
+  },
+  {
+   "id": "accepted",
+   "label": "Accepted"
+  },
+  {
+   "id": "under_review",
+   "label": "Under Review"
+  },
+  {
+   "id": "submitted",
+   "label": "Submitted"
+  },
+  {
+   "id": "in_preparation",
+   "label": "In Preparation"
+  }
+ ],
+ "publications": [
+  {
+   "id": 1015,
+   "title": "Trends and Burden of Breast and Cervical Cancer in Bangladesh: A Data-Driven Analysis and Future Outlook",
+   "authors": "Abdullah Al Rafi, Kashefatun Nur Orni, Tasnuba Ashraf Subah, Saima Akther, Ankita Acharjee, Imran Al Zuhayr, Debabrata Mallick",
+   "journal": "medRxiv 2025.12.05.25341679",
+   "year": "December 2025",
+   "category": "preprint",
+   "tags": "",
+   "isFirstAuthor": false,
+   "doi": "10.64898/2025.12.05.25341679",
+   "journalUrl": "",
+   "journalLink": "none"
+  },
+  {
+   "id": 100,
+   "title": "Inflammation-Induced Genetic Instability",
+   "authors": "",
+   "journal": "Springer Nature — Gallbladder Cancer: From Gallstones to Malignancy, Volume I: Biological Mechanisms and Diagnostic Approaches (Book Chapter)",
+   "year": "",
+   "category": "accepted",
+   "tags": "Book Chapter",
+   "isFirstAuthor": false,
+   "doi": "",
+   "journalUrl": "",
+   "journalLink": "none"
+  },
+  {
+   "id": 99,
+   "title": "Chemotherapy and Radiotherapy",
+   "authors": "",
+   "journal": "Springer Nature — Gallbladder Cancer: From Gallstones to Malignancy, Volume II: Clinical Management and Recent Advances (Book Chapter)",
+   "year": "",
+   "category": "accepted",
+   "tags": "Book Chapter",
+   "isFirstAuthor": false,
+   "doi": "",
+   "journalUrl": "",
+   "journalLink": "none"
+  },
+  {
+   "id": 96,
+   "title": "Heavy Metals and Neurodegeneration: Mechanisms, Implications, and Therapeutics Perspectives",
+   "authors": "",
+   "journal": "IBRO Neuroscience Reports (Review Article)",
+   "year": "",
+   "category": "under_review",
+   "tags": "Book Chapter",
+   "isFirstAuthor": false,
+   "doi": "",
+   "journalUrl": "",
+   "journalLink": "none"
+  },
+  {
+   "id": 91,
+   "title": "Emerging Insights into Neuroinflammation in Cerebrovascular Diseases: The Role of Microglia, Astrocytes, and Cytokine Cascades",
+   "authors": "Supervised by Dr. Mohammad Shahangir Biswas",
+   "journal": "",
+   "year": "",
+   "category": "in_preparation",
+   "tags": "Supervisor: Dr. Mohammad Shahangir Biswas, PhD",
+   "isFirstAuthor": false,
+   "doi": "",
+   "journalUrl": "",
+   "journalLink": "none"
+  },
+  {
+   "id": 90,
+   "title": "Recent Advances in the Diagnosis and Management of Neurodegenerative Diseases",
+   "authors": "Supervised by Dr. Mohammad Shahangir Biswas",
+   "journal": "",
+   "year": "",
+   "category": "in_preparation",
+   "tags": "Supervisor: Dr. Mohammad Shahangir Biswas, PhD",
+   "isFirstAuthor": false,
+   "doi": "",
+   "journalUrl": "",
+   "journalLink": "none"
+  }
+ ],
+ "experience": [
+  {
+   "id": 1,
+   "institution": "Aspire Institute Inc. — Cambridge, MA, United States",
+   "institutionUrl": "https://www.aspireleaders.org/",
+   "institutionLink": "link",
+   "badge": "Current",
+   "images": [],
+   "imagesLabel": "",
+   "certImages": [],
+   "certLabel": "",
+   "certIcon": "",
+   "certColor": "",
+   "certMethod": "modal",
+   "certStyle": "button",
+   "certShape": "pill",
+   "roles": [
+    {
+     "id": 11,
+     "title": "Campus Leader",
+     "startDate": "Aug 2026",
+     "endDate": "",
+     "description": "Representing Aspire Institute Inc. as a campus leader."
+    }
+   ],
+   "certUrl": ""
+  },
+  {
+   "id": 2,
+   "institution": "Hult Prize Bangladesh — Dhaka, Bangladesh",
+   "institutionUrl": "",
+   "institutionLink": "none",
+   "badge": "",
+   "images": [],
+   "imagesLabel": "",
+   "certImages": [],
+   "certLabel": "",
+   "certIcon": "",
+   "certColor": "",
+   "certMethod": "modal",
+   "certStyle": "button",
+   "certShape": "pill",
+   "roles": [
+    {
+     "id": 21,
+     "title": "Executive Committee Member — Social Media and Content",
+     "startDate": "Jan 2026",
+     "endDate": "Feb 2026",
+     "description": "Served as an officer in the Hult Prize USTC chapter, in the department of Social Media and Content."
+    }
+   ],
+   "certUrl": ""
+  },
+  {
+   "id": 3,
+   "institution": "Medium — San Francisco, California, United States",
+   "institutionUrl": "https://medium.com/@kashefatunnurr",
+   "institutionLink": "link",
+   "badge": "Current",
+   "images": [],
+   "imagesLabel": "",
+   "certImages": [],
+   "certLabel": "",
+   "certIcon": "",
+   "certColor": "",
+   "certMethod": "modal",
+   "certStyle": "button",
+   "certShape": "pill",
+   "roles": [
+    {
+     "id": 31,
+     "title": "Blog Writer",
+     "startDate": "2025",
+     "endDate": "",
+     "description": "Engage readers with well-researched, clear, and insightful content; build an online presence and grow a dedicated following through consistent publishing. Topics include science, technology, research, and creative writing."
+    }
+   ],
+   "certUrl": ""
+  },
+  {
+   "id": 4,
+   "institution": "Self-employed — Chittagong, Bangladesh",
+   "institutionUrl": "",
+   "institutionLink": "none",
+   "badge": "Current",
+   "images": [],
+   "imagesLabel": "",
+   "certImages": [],
+   "certLabel": "",
+   "certIcon": "",
+   "certColor": "",
+   "certMethod": "modal",
+   "certStyle": "button",
+   "certShape": "pill",
+   "roles": [
+    {
+     "id": 41,
+     "title": "Private Tutor",
+     "startDate": "2024",
+     "endDate": "",
+     "description": "Provide personalized tutoring for Class 6–8 students, creating lesson plans and study materials suited to their learning needs; guide students to improve understanding and academic performance, track progress, and maintain regular communication with parents."
+    }
+   ],
+   "certUrl": ""
+  },
+  {
+   "id": 5,
+   "institution": "Wet Lab Research Projects",
+   "institutionUrl": "",
+   "institutionLink": "none",
+   "badge": "Ongoing",
+   "images": [],
+   "imagesLabel": "",
+   "certImages": [],
+   "certLabel": "",
+   "certIcon": "",
+   "certColor": "",
+   "certMethod": "modal",
+   "certStyle": "button",
+   "certShape": "pill",
+   "roles": [
+    {
+     "id": 51,
+     "title": "Nutritional Assessment and Diuretic Activity of Hydroethanolic Extract and Solvent Fractions of the Roots of Lasia spinosa (L.) Thwaites",
+     "startDate": "2025",
+     "endDate": "",
+     "description": "Supervised by Dr. Mohammad Shahangir Biswas, PhD."
+    },
+    {
+     "id": 52,
+     "title": "Phytochemical Characterization and Evaluation of the Antioxidant, Antimicrobial, and Anticancer Potential of Cordyceps militaris Extracts Using In Vitro Models",
+     "startDate": "2025",
+     "endDate": "",
+     "description": "Supervised by Dr. Mohammad Shahangir Biswas, PhD."
+    }
+   ],
+   "certUrl": ""
+  },
+  {
+   "id": 6,
+   "institution": "Computational (Dry Lab) Research Projects",
+   "institutionUrl": "",
+   "institutionLink": "none",
+   "badge": "Ongoing",
+   "images": [],
+   "imagesLabel": "",
+   "certImages": [],
+   "certLabel": "",
+   "certIcon": "",
+   "certColor": "",
+   "certMethod": "modal",
+   "certStyle": "button",
+   "certShape": "pill",
+   "roles": [
+    {
+     "id": 61,
+     "title": "Artificial Intelligence for Computational Drug Discovery: Investigating CBP/p300 Bromodomain–Y16515 Interactions in Acute Myeloid Leukemia Therapy",
+     "startDate": "2025",
+     "endDate": "",
+     "description": "Supervised by Sohel Rana."
+    }
+   ],
+   "certUrl": ""
+  }
+ ],
+ "awards": [
+  {
+   "id": 1,
+   "title": "The Duke of Edinburgh's International Award 2026 (Bronze Award)",
+   "org": "The Duke of Edinburgh's International Award Foundation",
+   "period": "Sep 2026",
+   "meta": "Awardee",
+   "detail": "",
+   "orgUrl": "",
+   "orgLink": "none",
+   "certUrl": "",
+   "certLabel": "",
+   "certIcon": "",
+   "certColor": "",
+   "certMethod": "modal",
+   "certStyle": "button",
+   "certShape": "pill",
+   "certImages": []
+  },
+  {
+   "id": 2,
+   "title": "Aspire Leadership Award 2026",
+   "org": "Aspire Institute Inc.",
+   "period": "Jun 2026",
+   "meta": "Awardee",
+   "detail": "",
+   "orgUrl": "",
+   "orgLink": "none",
+   "certUrl": "",
+   "certLabel": "",
+   "certIcon": "",
+   "certColor": "",
+   "certMethod": "modal",
+   "certStyle": "button",
+   "certShape": "pill",
+   "certImages": []
+  }
+ ],
+ "sectionCopies": [
+  {
+   "id": "conferences",
+   "type": "awards",
+   "eyebrow": "Presentations",
+   "title": "Conferences & Seminars",
+   "navLabel": "Conferences",
+   "showInNav": true,
+   "data": {
+    "items": [
+     {
+      "id": 1,
+      "title": "Scholars' Convergence: Research & Innovation Summit 2026",
+      "org": "University of Chittagong",
+      "period": "30 Jan 2026",
+      "meta": "Poster Presentation",
+      "detail": "“Recent Advances in the Diagnosis and Management of Neurodegenerative Diseases”. Supervised by Dr. Mohammad Shahangir Biswas, PhD.",
+      "orgUrl": "",
+      "orgLink": "none",
+      "certUrl": "",
+      "certLabel": "",
+      "certIcon": "",
+      "certColor": "",
+      "certMethod": "modal",
+      "certStyle": "button",
+      "certShape": "pill",
+      "certImages": [],
+      "icon": "fa-solid fa-file-pen"
+     },
+     {
+      "id": 2,
+      "title": "World DNA Day 2025 – BBTech Science Club, USTC",
+      "org": "University of Science and Technology Chittagong",
+      "period": "31 May 2026",
+      "meta": "Model Presentation",
+      "detail": "",
+      "orgUrl": "",
+      "orgLink": "none",
+      "certUrl": "",
+      "certLabel": "",
+      "certIcon": "",
+      "certColor": "",
+      "certMethod": "modal",
+      "certStyle": "button",
+      "certShape": "pill",
+      "certImages": [],
+      "icon": "fa-solid fa-file-pen"
+     }
+    ]
+   }
+  },
+  {
+   "id": "certifications",
+   "type": "awards",
+   "eyebrow": "Training",
+   "title": "Licenses & Certifications",
+   "navLabel": "Certifications",
+   "showInNav": true,
+   "data": {
+    "items": [
+     {
+      "id": 1,
+      "title": "Next-Generation Sequencing: Pioneering Precision Oncology",
+      "org": "BBTech Science Club, USTC",
+      "period": "3 Nov 2025",
+      "meta": "Hybrid",
+      "detail": "",
+      "orgUrl": "",
+      "orgLink": "none",
+      "certUrl": "",
+      "certLabel": "",
+      "certIcon": "",
+      "certColor": "",
+      "certMethod": "modal",
+      "certStyle": "button",
+      "certShape": "pill",
+      "certImages": [],
+      "icon": "fa-solid fa-certificate"
+     },
+     {
+      "id": 2,
+      "title": "A Journey into the Realm of Undergraduate Research",
+      "org": "BBTech Journal Club & BBTech Science Club, USTC",
+      "period": "30 Oct 2025",
+      "meta": "Hybrid",
+      "detail": "",
+      "orgUrl": "",
+      "orgLink": "none",
+      "certUrl": "",
+      "certLabel": "",
+      "certIcon": "",
+      "certColor": "",
+      "certMethod": "modal",
+      "certStyle": "button",
+      "certShape": "pill",
+      "certImages": [],
+      "icon": "fa-solid fa-certificate"
+     },
+     {
+      "id": 3,
+      "title": "Mastering Research Writing: From Structure to Successful Publication",
+      "org": "BBTech Science Club, USTC",
+      "period": "3 Oct 2025",
+      "meta": "Hybrid",
+      "detail": "",
+      "orgUrl": "",
+      "orgLink": "none",
+      "certUrl": "",
+      "certLabel": "",
+      "certIcon": "",
+      "certColor": "",
+      "certMethod": "modal",
+      "certStyle": "button",
+      "certShape": "pill",
+      "certImages": [],
+      "icon": "fa-solid fa-certificate"
+     },
+     {
+      "id": 4,
+      "title": "Importance of Bioinformatics and Data Analysis in Scientific Research",
+      "org": "Plasma Cell Research Center (PCRC)",
+      "period": "26 Sep 2025",
+      "meta": "Online",
+      "detail": "",
+      "orgUrl": "",
+      "orgLink": "none",
+      "certUrl": "",
+      "certLabel": "",
+      "certIcon": "",
+      "certColor": "",
+      "certMethod": "modal",
+      "certStyle": "button",
+      "certShape": "pill",
+      "certImages": [],
+      "icon": "fa-solid fa-certificate"
+     },
+     {
+      "id": 5,
+      "title": "2nd Bioinformatics to Publication Workshop",
+      "org": "Innovative Research Center (IRC)",
+      "period": "19 Sep 2025",
+      "meta": "Online",
+      "detail": "",
+      "orgUrl": "",
+      "orgLink": "none",
+      "certUrl": "",
+      "certLabel": "",
+      "certIcon": "",
+      "certColor": "",
+      "certMethod": "modal",
+      "certStyle": "button",
+      "certShape": "pill",
+      "certImages": [],
+      "icon": "fa-solid fa-certificate"
+     },
+     {
+      "id": 6,
+      "title": "Fully Funded International Bootcamp on Genomics and Bioinformatics",
+      "org": "Genomac Institute Inc.",
+      "period": "8 May 2025",
+      "meta": "Online",
+      "detail": "",
+      "orgUrl": "",
+      "orgLink": "none",
+      "certUrl": "",
+      "certLabel": "",
+      "certIcon": "",
+      "certColor": "",
+      "certMethod": "modal",
+      "certStyle": "button",
+      "certShape": "pill",
+      "certImages": [],
+      "icon": "fa-solid fa-certificate"
+     },
+     {
+      "id": 7,
+      "title": "Basic Research Training with Emphasis on Computer Aided Drug Design and Publication",
+      "org": "CADD Lab GSTU",
+      "period": "2025",
+      "meta": "",
+      "detail": "",
+      "orgUrl": "",
+      "orgLink": "none",
+      "certUrl": "https://www.linkedin.com/in/kashefatunnurorni/details/certifications/1756058987092/single-media-viewer/?type=DOCUMENT&profileId=ACoAAFnwbh8BoyZYJwI3GkUgAkX4WaC9G4pfySU",
+      "certLabel": "Credential",
+      "certIcon": "",
+      "certColor": "",
+      "certMethod": "modal",
+      "certStyle": "button",
+      "certShape": "pill",
+      "certImages": [],
+      "icon": "fa-solid fa-certificate"
+     },
+     {
+      "id": 8,
+      "title": "Explorations in Innovative Medicine Through the Erasmus Mundus Joint Masters Scholarship",
+      "org": "USTC BBTECH Debate Club",
+      "period": "",
+      "meta": "",
+      "detail": "",
+      "orgUrl": "",
+      "orgLink": "none",
+      "certUrl": "https://www.linkedin.com/in/kashefatunnurorni/details/certifications/1756062977236/single-media-viewer/?profileId=ACoAAFnwbh8BoyZYJwI3GkUgAkX4WaC9G4pfySU",
+      "certLabel": "Credential",
+      "certIcon": "",
+      "certColor": "",
+      "certMethod": "modal",
+      "certStyle": "button",
+      "certShape": "pill",
+      "certImages": [],
+      "icon": "fa-solid fa-certificate"
+     }
+    ]
+   }
+  },
+  {
+   "id": "memberships",
+   "type": "awards",
+   "eyebrow": "Professional Networks",
+   "title": "Networks & Memberships",
+   "navLabel": "Memberships",
+   "showInNav": true,
+   "data": {
+    "items": [
+     {
+      "id": 1,
+      "title": "American Chemical Society (ACS) – Student Member",
+      "org": "Washington, DC, USA",
+      "period": "2025 – Present",
+      "meta": "",
+      "detail": "",
+      "orgUrl": "",
+      "orgLink": "none",
+      "certUrl": "",
+      "certLabel": "",
+      "certIcon": "",
+      "certColor": "",
+      "certMethod": "modal",
+      "certStyle": "button",
+      "certShape": "pill",
+      "certImages": [],
+      "icon": "fa-solid fa-id-card"
+     },
+     {
+      "id": 2,
+      "title": "American Society for Microbiology (ASM) – Student Member",
+      "org": "Washington, DC, USA",
+      "period": "2024 – Present",
+      "meta": "",
+      "detail": "Actively engaged in microbiology and biotechnology research initiatives as a student member, participating in collaborative scientific projects and community outreach.",
+      "orgUrl": "",
+      "orgLink": "none",
+      "certUrl": "",
+      "certLabel": "",
+      "certIcon": "",
+      "certColor": "",
+      "certMethod": "modal",
+      "certStyle": "button",
+      "certShape": "pill",
+      "certImages": [],
+      "icon": "fa-solid fa-id-card"
+     }
+    ]
+   }
+  }
+ ],
+ "customSections": [
+  {
+   "id": "languages",
+   "type": "text",
+   "eyebrow": "Communication",
+   "title": "Languages",
+   "navLabel": "Languages",
+   "showInNav": false,
+   "content": "- **Bengali** — Mother Tongue\n- **English** — listening B2, reading B2, spoken production B2, spoken interaction B2, writing B2\n\nCEFR levels: A1–A2 basic user; B1–B2 independent user; C1–C2 proficient user."
+  }
+ ],
+ "references": [
+  {
+   "id": 1,
+   "name": "Dr. Mohammad Shahangir Biswas, PhD",
+   "title": "Associate Professor and Chairman",
+   "dept": "Department of Biochemistry and Biotechnology\nUniversity of Science and Technology Chittagong\nChattogram-4202, Bangladesh",
+   "email": "shahangirbiswas@ustc.ac.bd",
+   "badge": "Academic Supervisor",
+   "deptUrl": "",
+   "deptLink": "none",
+   "photoUrl": "https://github.com/user-attachments/assets/a6546684-785a-4cbb-87e2-d35d0b4faea3"
+  }
+ ],
+ "gallery": [],
+ "galleryAlbums": [
+  "All Photos"
+ ],
+ "extracurricular": [],
+ "recommendations": [],
+ "sectionVisibility": {
+  "aboutMe": true,
+  "metrics": true,
+  "researchFocus": true,
+  "education": true,
+  "skills": true,
+  "publications": true,
+  "awards": true,
+  "experience": true,
+  "references": true,
+  "researchInterests": true,
+  "currentResearch": true,
+  "recentUpdates": true,
+  "publicationFilters": true,
+  "publicationList": true,
+  "awardsList": true,
+  "experienceList": true,
+  "referencesList": true,
+  "focusKeywords": true,
+  "contact": true,
+  "gallery": false,
+  "galleryAlbums": true,
+  "galleryList": true,
+  "researchPhilosophy": false,
+  "recommendations": false,
+  "extracurricular": false
+ },
+ "sectionOrder": [
+  "aboutMe",
+  "education",
+  "experience",
+  "metrics",
+  "skills",
+  "publications",
+  "researchFocus",
+  "focusKeywords",
+  "awards",
+  "conferences",
+  "certifications",
+  "memberships",
+  "languages",
+  "references",
+  "recommendations",
+  "contact"
+ ],
+ "siteText": {
+  "title": "Kashefatun Nur Orni | Biochemistry & Biotechnology Researcher",
+  "navTitle": "Biochemistry & Biotechnology",
+  "navEducation": "Education",
+  "navSkills": "Skills",
+  "navPublications": "Publications",
+  "navAwards": "Awards",
+  "navExperience": "Experience",
+  "navGallery": "Gallery",
+  "navReferences": "References",
+  "cv": "CV",
+  "downloadCv": "Download CV",
+  "heroBadge": "",
+  "researchDirection": "Direction & Approach",
+  "researchFocus": "Research Focus",
+  "researchInterests": "Research Interests",
+  "researchPhilosophy": "",
+  "currentWorking": "Currently Working On",
+  "recentUpdates": "Recent Updates",
+  "academicBackground": "Academic Background",
+  "academicCredentials": "Academic Credentials",
+  "coreExpertise": "Core Expertise",
+  "technicalCapabilities": "Technical Capabilities",
+  "scholarlyOutput": "Scholarly Output",
+  "publications": "Publications & Manuscripts",
+  "searchPublications": "Search title, journal, or topic...",
+  "recognition": "Recognition",
+  "awards": "Honours & Awards",
+  "careerTrajectory": "Career Trajectory",
+  "experience": "Experience & Research Projects",
+  "academicGallery": "Moments & Milestones",
+  "gallery": "Academic & Event Gallery",
+  "recommenders": "Recommenders",
+  "references": "Academic References",
+  "expandView": "Expand View",
+  "noMatching": "No matching manuscripts found.",
+  "doi": "DOI",
+  "firstAuthor": "First Author",
+  "published": "Published",
+  "underReview": "Under Review",
+  "manuscripts": "Manuscripts",
+  "firstAuthorMetric": "First-Author",
+  "yearsResearch": "Yrs Research Exp.",
+  "reference": "Reference",
+  "photo": "Photo",
+  "general": "General",
+  "allPhotos": "All Photos",
+  "rights": "All rights reserved.",
+  "viewAll": "View all manuscripts",
+  "showFewer": "Show fewer manuscripts",
+  "footerTitle": "Aspiring Researcher | Biochemistry & Biotechnology",
+  "noGalleryPhotos": "No gallery photos in this album.",
+  "visitLink": "",
+  "cgpaLabel": "CGPA",
+  "seeAll": "See all",
+  "seeLess": "Show fewer",
+  "certificate": "Credential",
+  "viewImages": "images",
+  "sendMessage": "Send me an email",
+  "recommendationsTitle": "Recommendations",
+  "testimonials": "What people say",
+  "navRecommendations": "Recommendations",
+  "contactTitle": "Contact Me",
+  "getInTouch": "Get in touch",
+  "navContact": "Contact",
+  "present": "Present",
+  "formError": "Please fill in every field with a valid email.",
+  "imageCounter": "Image {i} of {n}"
+ },
+ "typography": {
+  "metrics": "Inter",
+  "researchFocus": "Inter",
+  "education": "Inter",
+  "skills": "Inter",
+  "publications": "Inter",
+  "awards": "Inter",
+  "experience": "Inter",
+  "gallery": "Inter",
+  "references": "Inter",
+  "researchInterests": "Inter",
+  "researchPhilosophy": "Inter",
+  "currentResearch": "Inter",
+  "recentUpdates": "Inter",
+  "publicationFilters": "Inter",
+  "publicationList": "Inter",
+  "awardsList": "Inter",
+  "experienceList": "Inter",
+  "galleryAlbums": "Inter",
+  "galleryList": "Inter",
+  "referencesList": "Inter"
+ },
+ "layout": {
+  "sectionGap": 36,
+  "subGap": 14,
+  "pubCardOpacity": 60,
+  "twoCol": true,
+  "colLeft": 30,
+  "showIcon": false,
+  "showNum": false
+ },
+ "navStyle": {
+  "sticky": true,
+  "autoHide": false
+ },
+ "pageBg": {
+  "light": {
+   "desktop": {
+    "type": "color"
+   },
+   "mobile": {
+    "type": ""
+   }
+  },
+  "dark": {
+   "desktop": {
+    "type": "default"
+   },
+   "mobile": {
+    "type": ""
+   }
+  }
+ },
+ "globalStyles": {},
+ "sectionSettings": {
+  "metrics": {
+   "countEasing": "expo"
+  },
+  "researchFocus": {
+   "collapsed": false,
+   "styles": {
+    "title": {
+     "align": {
+      "desktop": "justify",
+      "mobile": "justify"
+     },
+     "size": {
+      "desktop": "28",
+      "mobile": "28"
+     }
+    }
+   }
+  },
+  "education": {
+   "collapsed": false,
+   "styles": {
+    "title": {
+     "align": {
+      "desktop": "justify",
+      "mobile": "justify"
+     },
+     "weight": {
+      "desktop": "700",
+      "mobile": "700"
+     },
+     "size": {
+      "desktop": "28",
+      "mobile": "28"
+     }
+    },
+    "eduInst": {
+     "size": {
+      "desktop": "13",
+      "mobile": "13"
+     }
+    }
+   },
+   "thickLine": false,
+   "numMode": "auto",
+   "showToggle": false,
+   "bg": "teal"
+  },
+  "skills": {
+   "collapsed": false,
+   "styles": {
+    "title": {
+     "align": {
+      "desktop": "justify",
+      "mobile": "justify"
+     },
+     "size": {
+      "desktop": "28",
+      "mobile": "28"
+     }
+    }
+   }
+  },
+  "publications": {
+   "collapsed": false,
+   "styles": {
+    "title": {
+     "align": {
+      "desktop": "justify",
+      "mobile": "justify"
+     },
+     "size": {
+      "desktop": "28",
+      "mobile": "28"
+     }
+    }
+   }
+  },
+  "awards": {
+   "collapsed": false,
+   "styles": {
+    "title": {
+     "align": {
+      "desktop": "justify",
+      "mobile": "justify"
+     },
+     "size": {
+      "desktop": "28",
+      "mobile": "28"
+     }
+    }
+   },
+   "showToggle": false
+  },
+  "experience": {
+   "collapsed": false,
+   "styles": {
+    "title": {
+     "align": {
+      "desktop": "justify",
+      "mobile": "justify"
+     },
+     "size": {
+      "desktop": "28",
+      "mobile": "28"
+     }
+    }
+   },
+   "bg": "paper"
+  },
+  "gallery": {
+   "collapsed": false,
+   "styles": {
+    "title": {
+     "align": {
+      "desktop": "justify",
+      "mobile": "justify"
+     },
+     "size": {
+      "desktop": "28",
+      "mobile": "28"
+     }
+    }
+   },
+   "showToggle": false
+  },
+  "references": {
+   "collapsed": false,
+   "styles": {
+    "title": {
+     "align": {
+      "desktop": "justify",
+      "mobile": "justify"
+     },
+     "size": {
+      "desktop": "28",
+      "mobile": "28"
+     }
+    }
+   },
+   "showToggle": false
+  },
+  "aboutMe": {
+   "styles": {
+    "title": {
+     "align": {
+      "desktop": "left",
+      "mobile": "left"
+     }
+    }
+   }
+  },
+  "extracurricular": {
+   "styles": {
+    "title": {
+     "size": {
+      "desktop": "28",
+      "mobile": "28"
+     }
+    }
+   }
+  },
+  "recommendations": {
+   "styles": {
+    "title": {
+     "size": {
+      "desktop": "28",
+      "mobile": "28"
+     }
+    }
+   }
+  },
+  "contact": {
+   "styles": {
+    "title": {
+     "size": {
+      "desktop": "28",
+      "mobile": "28"
+     }
+    }
+   }
+  }
+ },
+ "analytics": {
+  "goatcounter": "",
+  "showCount": false
+ }
+}
